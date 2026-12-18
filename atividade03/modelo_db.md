@@ -1,5 +1,13 @@
 ## Atividade 03 - Modelo de dados
 
+### Modelo Relacional
+
+![Modelo Relacional](modelo_relacional.png)
+
+---
+
+### Dicionário de Dados
+
 **Tabela** : Usuário
 
 *Descrição* : Contas de acesso ao sistema (matrícula e senha).
@@ -7,8 +15,8 @@
 | Colunas | Descrição | Tipo de Dado | Tamanho | Null | PK | FK | Unique | Identity | Default | Check |
 | ------- | --------- | ------------ | ------- | ---- | -- | -- | ------ | -------- | ------- | ----- |
 | id | Identificador do usuário | integer | — | ☐ | ☑ | ☐ | ☑ | ☑ | — | — |
-| senha | senha | varchar | 100 | ☐ | ☐ | ☐ | ☐ | ☐ | — | — |
 | nome | Nome de login | varchar | 150 | ☐ | ☐ | ☐ | ☐ | ☐ | — | — |
+| senha | senha | varchar | 100 | ☐ | ☐ | ☐ | ☐ | ☐ | — | — |
 | email | E-mail acadêmico | varchar | 254 | ☐ | ☐ | ☐ | ☐ | ☐ | — | — |
 | telefone | Telefone para contato | varchar | 12 | ☑ | ☐ | ☐ | ☐ | ☐ | — | — |
 | data_nasc | Data de Nascimento | date | —  | ☐ | ☐| ☐| ☐| ☐| — |— |
